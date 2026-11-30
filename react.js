@@ -19,7 +19,9 @@ const image = document.getElementById('fadingImage');
 
 if (slider && image) {
   slider.addEventListener('input', function() {
+    image.style.transition = 'none';
     image.style.opacity = this.value;
+    setTimeout(() => {image.style.transition = 'opacity 1.0s ease'; image.style.opacity = 1; slider.value = 1;}, 2000);
   });
 }
 
@@ -36,14 +38,27 @@ if (flip_btn && second_page.length > 0) {
 }
 
 /*fulgrim sword interactive*/
-
 const sword_btn = document.querySelector("#swrd");
 const sword_tx = document.querySelector("#sword_text");
 const modal = document.querySelector("#modal");
 let clickCount = 0;
 
+const idle = [
+  "Click me",
+  "Do it",
+  "Join chaos"
+];
+
+let scroll = 0;
+
+const idle_cycle = setInterval(() => {
+  scroll = (scroll + 1) % idle.length; 
+  sword_tx.textContent = idle[scroll]; 
+}, 1500);
+
 if (sword_btn) {
   sword_btn.addEventListener('click', function(event) {
+  clearInterval(idle_cycle);
   clickCount++;
     if (clickCount === 1){
       sword_tx.textContent = "Keep going";
