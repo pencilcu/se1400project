@@ -59,3 +59,14 @@ if (sword_btn) {
     }
   });
 }
+
+/* submit form */
+const submited = document.querySelector("purchase");
+const pur_form = document.querySelector("purchase_form");
+
+if (submited) {
+  submited.addEventListener('submit', function(event) {
+    event.preventDefault();
+    pur_form.classList.remove("visible");
+  });
+}
