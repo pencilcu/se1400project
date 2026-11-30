@@ -56,13 +56,15 @@ body {
 
 .box-Computer { 
   display: flex;
-  background-image: url('blank-desktop-computer.jpg'); 
+  background-image: url('computer.png'); 
   background-size: contain; 
+  background-repeat: no-repeat;
+  background-position: center;
   width: 80%; 
   aspect-ratio: 1 / 1; 
   line-height: 50px; 
-  color: white; 
   text-decoration: none; 
+  color: white;
   grid-column: 2/3;  
   grid-row: 1;
   justify-self: center;

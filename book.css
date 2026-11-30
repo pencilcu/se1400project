@@ -121,12 +121,13 @@ body {
 }
 .sword{
   display: flex;
-  background-image: url('sword.jpg'); 
+  background-image: url('pocket-knife.png'); 
   background-size: contain; 
-  width: 40%; 
+  width: 30%; 
   aspect-ratio: 1 / 1; 
   line-height: 50px; 
-  color: white; 
+  border: none;
+  background-color: transparent;
   text-decoration: none; 
   justify-content: center;
   align-items: center;
