@@ -325,6 +325,9 @@ input:user-invalid, textarea:user-invalid{
 .p.visible {
   display: block; 
 }
+input[type="radio"] {
+  accent-color: var(--red);
+}
 
 @media(max-width: 768px){
   body {
