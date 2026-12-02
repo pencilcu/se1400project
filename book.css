@@ -331,7 +331,7 @@ input[type="radio"] {
 
 @media(max-width: 768px){
   body {
-    min-height: 100vh;
+    min-height: 100dvh;
     grid-template-columns: 100%;
     grid-template-rows: 1fr 1fr;
   }
