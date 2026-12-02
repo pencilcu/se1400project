@@ -5,11 +5,13 @@
   --dark-red: #8E2834;
   --brown: #D75635;
 }
+
 html, body{ 
   margin: 0;
   padding: 0;
   scroll-behavior: smooth;
 } 
+
 a {
   font-size: clamp(0.8rem, 0.5vw + 0.875rem, 2rem)
 }
