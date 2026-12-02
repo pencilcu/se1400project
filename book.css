@@ -40,6 +40,7 @@ body {
   font-size: clamp(1rem, 0.4458rem + 2.3333vw, 2.3125rem);
 }
 
+
 /* boxes */
 .left_cover{
   height: 80%; 
@@ -305,7 +306,7 @@ input:user-invalid, textarea:user-invalid{
   box-sizing: border-box;
   color: white;
   padding: 5px;
-  font-size: clamp(0.3125rem, -0.8594rem + 3.75vw, 1.25rem);
+  font-size: clamp(26px, calc(24.286px + 0.476vw), 30px);
   justify-content: center;
   align-items: center;
 }
