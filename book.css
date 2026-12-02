@@ -389,7 +389,7 @@ input[type="radio"] {
     z-index: 10;
     flex: 1; 
     min-width: 0;
-    width: auto;
+    width: 20%;
   }
   .flip_btn{
     grid-column: 1/2;
@@ -397,7 +397,7 @@ input[type="radio"] {
     z-index: 10;
     flex: 1; 
     min-width: 0;
-    width: auto;
+    width: 20%;
   }
 }
 
