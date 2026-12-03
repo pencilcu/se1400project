@@ -51,12 +51,11 @@ const idle = [
 
 let scroll = 0;
 
-const idle_cycle = setInterval(() => {
+if (sword_btn) {
+  const idle_cycle = setInterval(() => {
   scroll = (scroll + 1) % idle.length; 
   sword_tx.textContent = idle[scroll]; 
-}, 1500);
-
-if (sword_btn) {
+  }, 1500);
   sword_btn.addEventListener('click', function(event) {
   clearInterval(idle_cycle);
   clickCount++;
