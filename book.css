@@ -238,9 +238,7 @@ fieldset{
   gap: 1rem;
 }
 legend{
-  color: var(--dark-red);
   padding: 0 0.5rem;
-  font-size: 1.05rem;
 }
 form label{
   color: var(--dark-red);

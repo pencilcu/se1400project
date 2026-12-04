@@ -83,6 +83,15 @@ if (submited && pur_form) {
   submited.addEventListener('submit', function(event) {
     event.preventDefault();
     pur_form.remove();
-    succsess.textContent = "Submitted"
+    const today = new Date();
+    const currentDay = today.getDate();     
+    const currentMonth = today.getMonth() + 1;
+    const nextWeek = new Date(today);
+    nextWeek.setDate(today.getDate() + 7);
+
+    const futureDay = nextWeek.getDate();
+    const futureMonth = nextWeek.getMonth() + 1;
+
+    succsess.textContent = `Submitted! Book will arrive ${futureMonth}/${futureDay}`;
   });
 }
