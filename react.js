@@ -16,12 +16,14 @@ if (buttons && feedback) {
 /* change opacity of image in lionel */
 const slider = document.getElementById('fadeSlider');
 const image = document.getElementById('fadingImage');
+let resetTimer;
 
 if (slider && image) {
   slider.addEventListener('input', function() {
-    image.style.transition = 'none';
+    clearTimeout(resetTimer);
+    image.style.transition = "none";
     image.style.opacity = this.value;
-    setTimeout(() => {image.style.transition = 'opacity 1.0s ease'; image.style.opacity = 1; slider.value = 1;}, 2000);
+    resetTimer = setTimeout(() => {image.style.transition = 'opacity 1.0s ease'; image.style.opacity = 1; slider.value = 1;}, 2000);
   });
 }
 
@@ -83,15 +85,14 @@ if (submited && pur_form) {
   submited.addEventListener('submit', function(event) {
     event.preventDefault();
     pur_form.remove();
-    const today = new Date();
-    const currentDay = today.getDate();     
-    const currentMonth = today.getMonth() + 1;
-    const nextWeek = new Date(today);
-    nextWeek.setDate(today.getDate() + 7);
+    const nextWeek = new Date();
+    nextWeek.setDate(nextWeek.getDate() + 7);
 
-    const futureDay = nextWeek.getDate();
-    const futureMonth = nextWeek.getMonth() + 1;
+    const formattedDate = nextWeek.toLocaleDateString("en-US", {
+      month: "short",
+      day: "numeric",
+    });
 
-    succsess.textContent = `Submitted! Book will arrive ${futureMonth}/${futureDay}`;
+    succsess.textContent = `Submitted! Book will arrive ${formattedDate}`;
   });
 }
