@@ -299,12 +299,12 @@ input:user-invalid, textarea:user-invalid{
   width: 100%;
   height: 10%;
   border-radius: 0.25rem;
+  font-size: clamp(0.5rem, -0.0806rem + 2.4444vw, 1.875rem);
   cursor: pointer;
   grid-row: 1;
   box-sizing: border-box;
   color: white;
   padding: 5px;
-  font-size: clamp(26px, calc(24.286px + 0.476vw), 30px);
   justify-content: center;
   align-items: center;
 }
@@ -313,14 +313,12 @@ input:user-invalid, textarea:user-invalid{
   align-self: flex-end;
   justify-self: end; 
   overflow: hidden;
-  font-size: clamp(0.5rem, -0.0806rem + 2.4444vw, 1.875rem);
 }
 .go_back_btn {
   grid-column: 1/2; 
   justify-self: flex-start;
   align-self: flex-end;
   overflow: hidden;
-  font-size: clamp(0.5rem, -0.0806rem + 2.4444vw, 1.875rem);
 }
 .p {
   display: none;
