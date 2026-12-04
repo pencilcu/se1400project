@@ -299,12 +299,13 @@ input:user-invalid, textarea:user-invalid{
   width: 100%;
   height: 10%;
   border-radius: 0.25rem;
+  padding: 10px 35px; 
+  box-sizing: border-box;
   font-size: clamp(1.125rem, 0.8083rem + 1.3333vw, 1.875rem);
   cursor: pointer;
   grid-row: 1;
   box-sizing: border-box;
   color: white;
-  padding: 5px;
   justify-content: center;
   align-items: center;
 }
