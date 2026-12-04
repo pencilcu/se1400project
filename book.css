@@ -261,7 +261,7 @@ button[type="submit"]{
   font-weight: bold;
   border-radius: 0.25rem;
   cursor: pointer;
-  align-self: flex-start;
+  align-self: center;
 }
 input:user-invalid, textarea:user-invalid{
   border-color: var(--dark-red);
