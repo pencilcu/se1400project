@@ -154,7 +154,7 @@ body {
 .move_middle {
   display: flex;
   flex-direction: column; 
-  justify-content: center;
+  justify-content: safe center;
   align-items: center;
   text-align: center;
 }
@@ -312,11 +312,15 @@ input:user-invalid, textarea:user-invalid{
   grid-column: 4/5; 
   align-self: flex-end;
   justify-self: end; 
+  overflow: hidden;
+  font-size: clamp(0.5rem, -0.0806rem + 2.4444vw, 1.875rem);
 }
 .go_back_btn {
   grid-column: 1/2; 
   justify-self: flex-start;
   align-self: flex-end;
+  overflow: hidden;
+  font-size: clamp(0.5rem, -0.0806rem + 2.4444vw, 1.875rem);
 }
 .p {
   display: none;
@@ -330,7 +334,7 @@ input[type="radio"] {
 
 @media(max-width: 768px){
   body {
-    min-height: 100dvh;
+    min-height: 100vh;
     grid-template-columns: 100%;
     grid-template-rows: 1fr 1fr;
   }
